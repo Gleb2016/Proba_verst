@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style: none;
+}
+
+body {
+    background-color: rgb(188, 130, 241);
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    background-color: antiquewhite;
+    
+}
+
+footer {
+    background-color: antiquewhite;
+    text-align: center;
+    color: black;
+    padding: 20px, 40px;
+}
+
+footer p:last-child {
+    text-align: center;
+    margin-top: 15px;
+}
+
+#about {
+    background-color: rgb(252, 165, 252);
+    padding: 20px, 40px;
+    text-align: center;
+    
+}
+
+blockquote{
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+#content1 {
+    background-color: rgb(163, 78, 163);
+    padding: 20px, 40px;
+    text-align: center;
+}
+
+#content2 {
+    background-color: rgb(163, 78, 163);
+    padding: 20px, 40px;    
+    text-align: center;
+}
+
+#content3 {
+    background-color: rgb(163, 78, 163);
+    padding: 20px, 40px;
+    text-align: center;
+}
+
+#content4 {
+    background-color: rgb(163, 78, 163);
+    padding: 20px, 40px;
+    text-align: center;
+}
+
+img {
+    margin: 15px 0;                     
+    padding: 5px;                       
+    background-color: white;            
+}
+
+figcaption {
+    text-align: center;                 
+    margin-top: 5px;                    
+    color: yellow;
+    font-size: 14px;                    
+}
+
+#articles {
+    padding: 20px, 40px;
+}
+
+h2 {
+    text-align: center;
+}
+
+p{
+    text-align: justify;
+    font-size: 20px;
+    margin-top: 0px;
+    padding: 0px 20px 20px 20px; 
+}
+
+.glavnaya{
+    font-size: 30px;
+        padding: 12px 20px;
+
+}
+
+.BBED{
+    font-size: 20px;
+    padding: 12px 20px;
+
+}
+
+.infa{
+    font-size: 20px;
+    margin-bottom: 12px;
+    padding: 12px 20px;
+}
+
+body{
+    /* border: 10px solid red; */
+    font-size: initial;   
+}
+
+a:link { /* меняет цвет сылки пока по ней не перешли */
+    color: blueviolet;
+}
+
+a:visited{ /* меняет цвет сылки после перехода поней */
+    color: yellow;
+}
+
+a:active{ 
+    color: rgb(58, 30, 25);
+}
+
+a:hover{ /* меняет цвет когда наводишь мышкой на сылку */
+    color: rgb(255, 100, 247);
+}
+
+a:focus{ /* меняет цвет после нажатие по сылке */
+    color: rgb(131, 252, 127);
+}
+
+.h2-new::after{
+    content: "new";
+    color: yellowgreen;
+    margin-left: 15px ;
+}
+
+.links li{
+    background-color: aqua;
+}
+
+dl{
+    padding-left: 20px;
+}
+
+.my-table{
+    border: solid 20px blue;
+    border-collapse: collapse;
+}
+
+.my-table td, .my-table th{
+    border: solid 2px red;
+    padding: 10px 15px;
+}
